@@ -126,5 +126,5 @@ window.animSVG=function(p,e){
  try{const nm=e&&e.k==='s'&&BY_ID[e.id];if(nm&&FN[nm])return render(nm,e)}catch(x){}
  return PREV.apply(this,arguments);
 };
-window.FT_ANIM6={FN:FN,BY_ID:BY_ID};
+window.FT_ANIM6={FN:FN,BY_ID:BY_ID,META:META,pose:pose,ln:ln,pad:pad,ST:ST,FL:FL};
 })();
