@@ -46,7 +46,13 @@ const DIRECT={
  squat:[['Fit Push',FP+'prisedaniya-so-shtangoy-na-spine/']],
  hipthrust:[['Fit Push (мостик со штангой со скамьи)',FP+'yagodichnyy-mostik-so-shtangoy-so-skame-m/']],
  pushup:[['Fit Push (со средней постановкой рук)',FP+'otzhimaniya-so-sredney-postanovkoy-ruk/']],
- declpushup:[['Fit Push (с поднятыми ногами)',FP+'otzhimaniya-s-podnyatymi-nogami/']]
+ declpushup:[['Fit Push (с поднятыми ногами)',FP+'otzhimaniya-s-podnyatymi-nogami/']],
+ tbarrow:[['Fit Push (вариант «с упором в пол»)',FP+'tyaga-t-grifa-s-uporom-v-pol/']],
+ chestmach:[['Fit Push (блочный тренажёр)',FP+'zhim-v-trenazhere-sidya-na-grud-pered-soboy-blochnyy/']],
+ seatedcable:[['Fit Push (узкая рукоять)',FP+'tyaga-gorizontalnogo-bloka/']],
+ cablerow1:[['Fit Push (сидя)',FP+'tyaga-gorizontalnogo-bloka-sidya-odnoy-rukoy/']],
+ calf:[['Fit Push',FP+'podyomy-na-noski-v-trenazhere/']],
+ seatedcalf:[['Fit Push',FP+'podem-na-noski-sidya-v-trenazhere/']]
 };
 const ALL=['Fit Push: все упражнения на '];
 const CAT={shoulders:[ALL[0]+'плечи','https://fitpush.ru/exercises/plechi/'],quads:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],hams:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],glutes:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],biceps:[ALL[0]+'бицепс','https://fitpush.ru/exercises/biceps/'],triceps:[ALL[0]+'трицепс','https://fitpush.ru/exercises/triceps/'],abs:[ALL[0]+'пресс','https://fitpush.ru/exercises/press/'],chest:[ALL[0]+'грудь','https://fitpush.ru/exercises/grud/'],back:[ALL[0]+'спину','https://fitpush.ru/exercises/spina/']};
