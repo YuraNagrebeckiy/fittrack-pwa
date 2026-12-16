@@ -28,9 +28,21 @@ const DIRECT={
  legcurl:[['Fit Push (вариант «сидя»)',FP+'sgibaniya-nog-sidya/']],
  rdl:[['Fit Push',FP+'rumynskaya-tyaga-so-shtangoy/']],
  lunge:[['Fit Push (выпады на месте)',FP+'vypady-s-gantelyami-vpered-na-meste/']],
- bulgarian:[['Fit Push',FP+'bolgarskiy-vypad-s-gantelyami/']]
+ bulgarian:[['Fit Push',FP+'bolgarskiy-vypad-s-gantelyami/']],
+ curl:[['Fit Push',FP+'podem-ganteley-na-bitseps-stoya/']],
+ hammer:[['Fit Push',FP+'sgibaniya-ruk-s-gantelyami-hvatom-molot-stoya/']],
+ barcurl:[['Fit Push',FP+'sgibaniya-ruk-so-shtangoy-stoya/']],
+ skull:[['Fit Push',FP+'frantsuzskiy-zhim-lezha/']],
+ pushdown:[['Fit Push',FP+'razgibaniya-ruk-s-verhnego-bloka-na-tritseps/']],
+ cableoh:[['Fit Push (вариант «в наклоне»)',FP+'razgibaniya-iz-za-golovy-v-verhnem-bloke-v-naklone-s-kanatnoy-rukoyatkoy/']],
+ plank:[['Fit Push (планка на локтях)',FP+'planka-na-loktyah/']],
+ hangraise:[['Fit Push',FP+'podem-nog-v-vise-na-perekladine/']],
+ legraise:[['Fit Push',FP+'podem-nog-v-vise-na-loktyah/']],
+ crunch:[['Fit Push (скручивания лёжа на полу)',FP+'skruchivaniya-lezha-na-polu-bez-otryva-poyasnitsy/']],
+ mountain:[['Fit Push (вариант «на локтях»)',FP+'alpinist-v-planke-na-loktyah/']]
 };
-const CAT={shoulders:['Fit Push: все упражнения на плечи','https://fitpush.ru/exercises/plechi/'],quads:['Fit Push: все упражнения на ноги','https://fitpush.ru/exercises/nogi/'],hams:['Fit Push: все упражнения на ноги','https://fitpush.ru/exercises/nogi/'],glutes:['Fit Push: все упражнения на ноги','https://fitpush.ru/exercises/nogi/']};
+const ALL=['Fit Push: все упражнения на '];
+const CAT={shoulders:[ALL[0]+'плечи','https://fitpush.ru/exercises/plechi/'],quads:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],hams:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],glutes:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],biceps:[ALL[0]+'бицепс','https://fitpush.ru/exercises/biceps/'],triceps:[ALL[0]+'трицепс','https://fitpush.ru/exercises/triceps/'],abs:[ALL[0]+'пресс','https://fitpush.ru/exercises/press/']};
 const q=(site,n)=>'https://yandex.ru/search/?text='+encodeURIComponent('site:'+site+' '+n);
 const short=u=>u.replace(/^https?:\/\//,'').replace(/\/$/,'');
 function block(e){
