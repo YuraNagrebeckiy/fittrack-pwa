@@ -39,10 +39,13 @@ const DIRECT={
  hangraise:[['Fit Push',FP+'podem-nog-v-vise-na-perekladine/']],
  legraise:[['Fit Push',FP+'podem-nog-v-vise-na-loktyah/']],
  crunch:[['Fit Push (скручивания лёжа на полу)',FP+'skruchivaniya-lezha-na-polu-bez-otryva-poyasnitsy/']],
- mountain:[['Fit Push (вариант «на локтях»)',FP+'alpinist-v-planke-na-loktyah/']]
+ mountain:[['Fit Push (вариант «на локтях»)',FP+'alpinist-v-planke-na-loktyah/']],
+ pec:[['Fit Push',FP+'svedeniya-ruk-v-babochke/']],
+ pulldown:[['Fit Push (широким хватом к груди)',FP+'tyaga-verhnego-bloka-shirokim-hvatom/']],
+ bbrow:[['Fit Push',FP+'tyaga-shtangi-v-naklone/']]
 };
 const ALL=['Fit Push: все упражнения на '];
-const CAT={shoulders:[ALL[0]+'плечи','https://fitpush.ru/exercises/plechi/'],quads:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],hams:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],glutes:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],biceps:[ALL[0]+'бицепс','https://fitpush.ru/exercises/biceps/'],triceps:[ALL[0]+'трицепс','https://fitpush.ru/exercises/triceps/'],abs:[ALL[0]+'пресс','https://fitpush.ru/exercises/press/']};
+const CAT={shoulders:[ALL[0]+'плечи','https://fitpush.ru/exercises/plechi/'],quads:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],hams:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],glutes:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],biceps:[ALL[0]+'бицепс','https://fitpush.ru/exercises/biceps/'],triceps:[ALL[0]+'трицепс','https://fitpush.ru/exercises/triceps/'],abs:[ALL[0]+'пресс','https://fitpush.ru/exercises/press/'],chest:[ALL[0]+'грудь','https://fitpush.ru/exercises/grud/'],back:[ALL[0]+'спину','https://fitpush.ru/exercises/spina/']};
 const q=(site,n)=>'https://yandex.ru/search/?text='+encodeURIComponent('site:'+site+' '+n);
 const short=u=>u.replace(/^https?:\/\//,'').replace(/\/$/,'');
 function block(e){
