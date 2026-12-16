@@ -21,9 +21,16 @@ const DIRECT={
  sumodl:[['Fit Push',FP+'stanovaya-tyaga-sumo/']],
  pullup:[['Fit Push (вариант «широким хватом»)',FP+'podtyagivaniya-shirokim-hvatom/']],
  revpd:[['Fit Push',FP+'tyaga-verhnego-bloka-obratnym-hvatom/']],
- closepd:[['Fit Push (параллельный хват)',FP+'tyaga-verhnego-bloka-uzkim-parallelnym-hvatom/']]
+ closepd:[['Fit Push (параллельный хват)',FP+'tyaga-verhnego-bloka-uzkim-parallelnym-hvatom/']],
+ frontsquat:[['Fit Push',FP+'prisedaniya-so-shtangoy-pered-soboy/']],
+ legpress:[['Fit Push',FP+'zhim-nogami/']],
+ legext:[['Fit Push',FP+'razgibanie-nog/']],
+ legcurl:[['Fit Push (вариант «сидя»)',FP+'sgibaniya-nog-sidya/']],
+ rdl:[['Fit Push',FP+'rumynskaya-tyaga-so-shtangoy/']],
+ lunge:[['Fit Push (выпады на месте)',FP+'vypady-s-gantelyami-vpered-na-meste/']],
+ bulgarian:[['Fit Push',FP+'bolgarskiy-vypad-s-gantelyami/']]
 };
-const CAT={shoulders:['Fit Push: все упражнения на плечи','https://fitpush.ru/exercises/plechi/']};
+const CAT={shoulders:['Fit Push: все упражнения на плечи','https://fitpush.ru/exercises/plechi/'],quads:['Fit Push: все упражнения на ноги','https://fitpush.ru/exercises/nogi/'],hams:['Fit Push: все упражнения на ноги','https://fitpush.ru/exercises/nogi/'],glutes:['Fit Push: все упражнения на ноги','https://fitpush.ru/exercises/nogi/']};
 const q=(site,n)=>'https://yandex.ru/search/?text='+encodeURIComponent('site:'+site+' '+n);
 const short=u=>u.replace(/^https?:\/\//,'').replace(/\/$/,'');
 function block(e){
