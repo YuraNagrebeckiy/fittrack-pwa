@@ -52,7 +52,11 @@ const DIRECT={
  seatedcable:[['Fit Push (узкая рукоять)',FP+'tyaga-gorizontalnogo-bloka/']],
  cablerow1:[['Fit Push (сидя)',FP+'tyaga-gorizontalnogo-bloka-sidya-odnoy-rukoy/']],
  calf:[['Fit Push',FP+'podyomy-na-noski-v-trenazhere/']],
- seatedcalf:[['Fit Push',FP+'podem-na-noski-sidya-v-trenazhere/']]
+ seatedcalf:[['Fit Push',FP+'podem-na-noski-sidya-v-trenazhere/']],
+ frontraise:[['Fit Push',FP+'podyomy-ruk-s-gantelyami-pered-soboy/']],
+ hyper:[['Fit Push',FP+'giperekstenziya/']],
+ stepup:[['Fit Push (на тумбу)',FP+'zashagivaniya-na-tumbu/']],
+ revlunge:[['Fit Push (без отягощения)',FP+'vypady-na-meste-nazad/']]
 };
 const ALL=['Fit Push: все упражнения на '];
 const CAT={shoulders:[ALL[0]+'плечи','https://fitpush.ru/exercises/plechi/'],quads:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],hams:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],glutes:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],biceps:[ALL[0]+'бицепс','https://fitpush.ru/exercises/biceps/'],triceps:[ALL[0]+'трицепс','https://fitpush.ru/exercises/triceps/'],abs:[ALL[0]+'пресс','https://fitpush.ru/exercises/press/'],chest:[ALL[0]+'грудь','https://fitpush.ru/exercises/grud/'],back:[ALL[0]+'спину','https://fitpush.ru/exercises/spina/']};
