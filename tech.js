@@ -42,7 +42,11 @@ const DIRECT={
  mountain:[['Fit Push (вариант «на локтях»)',FP+'alpinist-v-planke-na-loktyah/']],
  pec:[['Fit Push',FP+'svedeniya-ruk-v-babochke/']],
  pulldown:[['Fit Push (широким хватом к груди)',FP+'tyaga-verhnego-bloka-shirokim-hvatom/']],
- bbrow:[['Fit Push',FP+'tyaga-shtangi-v-naklone/']]
+ bbrow:[['Fit Push',FP+'tyaga-shtangi-v-naklone/']],
+ squat:[['Fit Push',FP+'prisedaniya-so-shtangoy-na-spine/']],
+ hipthrust:[['Fit Push (мостик со штангой со скамьи)',FP+'yagodichnyy-mostik-so-shtangoy-so-skame-m/']],
+ pushup:[['Fit Push (со средней постановкой рук)',FP+'otzhimaniya-so-sredney-postanovkoy-ruk/']],
+ declpushup:[['Fit Push (с поднятыми ногами)',FP+'otzhimaniya-s-podnyatymi-nogami/']]
 };
 const ALL=['Fit Push: все упражнения на '];
 const CAT={shoulders:[ALL[0]+'плечи','https://fitpush.ru/exercises/plechi/'],quads:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],hams:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],glutes:[ALL[0]+'ноги','https://fitpush.ru/exercises/nogi/'],biceps:[ALL[0]+'бицепс','https://fitpush.ru/exercises/biceps/'],triceps:[ALL[0]+'трицепс','https://fitpush.ru/exercises/triceps/'],abs:[ALL[0]+'пресс','https://fitpush.ru/exercises/press/'],chest:[ALL[0]+'грудь','https://fitpush.ru/exercises/grud/'],back:[ALL[0]+'спину','https://fitpush.ru/exercises/spina/']};
