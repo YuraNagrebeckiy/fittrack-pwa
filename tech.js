@@ -11,7 +11,17 @@ const DIRECT={
  facepull:[['Fit Push',FP+'tyaga-s-verhnego-bloka-k-litsu/']],
  barpress:[['Fit Push',FP+'zhim-so-shtangoy-stoya/']],
  upright:[['Fit Push',FP+'tyaga-shtangi-k-podborodku/']],
- reversefly:[['Fit Push',FP+'otvedeniya-ruk-nazad-v-trenazhere-na-zadnie-delty/']]
+ reversefly:[['Fit Push',FP+'otvedeniya-ruk-nazad-v-trenazhere-na-zadnie-delty/']],
+ bench:[['Fit Push',FP+'zhim-shtangi-lyozha/']],
+ dbbench:[['Fit Push',FP+'zhim-ganteley-lezha-na-skame/']],
+ inclinedb:[['Fit Push',FP+'zhim-ganteley-lezha-na-naklonnoy-skame/']],
+ closebench:[['Fit Push',FP+'zhim-shtangi-lyozha-uzkim-hvatom/']],
+ dbrow:[['Fit Push',FP+'tyaga-ganteli-v-naklone-odnoy-rukoy-s-uporom-ob-skamyu/']],
+ deadlift:[['Fit Push',FP+'stanovaya-tyaga/']],
+ sumodl:[['Fit Push',FP+'stanovaya-tyaga-sumo/']],
+ pullup:[['Fit Push (вариант «широким хватом»)',FP+'podtyagivaniya-shirokim-hvatom/']],
+ revpd:[['Fit Push',FP+'tyaga-verhnego-bloka-obratnym-hvatom/']],
+ closepd:[['Fit Push (параллельный хват)',FP+'tyaga-verhnego-bloka-uzkim-parallelnym-hvatom/']]
 };
 const CAT={shoulders:['Fit Push: все упражнения на плечи','https://fitpush.ru/exercises/plechi/']};
 const q=(site,n)=>'https://yandex.ru/search/?text='+encodeURIComponent('site:'+site+' '+n);
